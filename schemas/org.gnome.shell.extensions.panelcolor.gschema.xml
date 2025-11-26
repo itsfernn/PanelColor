@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.panelcolor" path="/org/gnome/shell/extensions/panelcolor/">
+    <key name="default-color" type="s">
+      <default>"#000000"</default>
+      <summary>Default Theme</summary>
+    </key>
+
+    <key name="other-color" type="s">
+      <default>"#ffffff"</default>
+      <summary>Dark Theme</summary>
+    </key>
+
+
+  </schema>
+</schemalist>
+

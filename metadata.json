@@ -1,0 +1,9 @@
+{
+    "name": "Panel Color",
+    "description": "Dynamically set the GNOME Shell panel color based on light or dark themes.",
+    "uuid": "panelcolor@itsfernn",
+    "shell-version": [
+        "49"
+    ],
+    "settings-schema": "org.gnome.shell.extensions.panelcolor"
+}
