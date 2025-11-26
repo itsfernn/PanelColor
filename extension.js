@@ -51,7 +51,7 @@ export default class PanelColor extends Extension {
         for (let id of this.color_signal_ids) {
             if (id && this.settings) this.settings.disconnect(id);
         }
-        this.color_signal_ids = [];
+        this.color_signal_ids = null;
 
         if (this._stylesheetFile) {
             let themeContext = St.ThemeContext.get_for_stage(global.stage);
