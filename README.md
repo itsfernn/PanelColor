@@ -1,11 +1,7 @@
-<p align="center">
+<div align="center">
     <img src="resources/icon.png" alt="Panel Color" width="100" />
-
-    <br>
-
     <h1 align="center">Panel Color</h1>
-
-  </p>
+  </div>
 
 **Panel Color** — a simple GNOME Shell extension that allows you to set a custom color for the top bar panel, with automatic support for light and dark themes.
 
